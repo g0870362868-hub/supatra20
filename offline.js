@@ -1,0 +1,32 @@
+﻿{
+	"version": 1770778613,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/player2-sheet0.png",
+		"images/player2-sheet1.png",
+		"images/background-sheet0.png",
+		"images/sprite2-sheet0.png",
+		"images/golditem-sheet0.png",
+		"images/greenitem-sheet0.png",
+		"images/obj_turret-sheet0.png",
+		"images/obj_bullet-sheet0.png",
+		"images/obj_bg1-sheet0.png",
+		"images/btn_mute-sheet0.png",
+		"images/btn_mute-sheet1.png",
+		"images/obj_green-sheet0.png",
+		"images/obj_red-sheet0.png",
+		"images/background1-sheet0.png",
+		"images/sprite-sheet0.png",
+		"images/sprite4-sheet0.png",
+		"images/game-sheet0.png",
+		"images/th-sheet0.png",
+		"images/play-sheet0.png",
+		"media/ชน.ogg",
+		"media/ยิง.ogg",
+		"media/เก็บไอเทม.ogg",
+		"media/โดด.ogg"
+	]
+}
